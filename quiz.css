@@ -1,0 +1,175 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #817777;
+    font-family: sans-serif;
+    padding: 1rem;
+    /* position: relative; */
+    /* margin: auto; */
+display: flex;
+    
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+
+}
+.container{
+    background-color: #fff;
+width: 100%;
+padding: 1rem;
+overflow: hidden;
+}
+
+.container .screen{
+text-align: center;
+display: none;
+
+}
+.container .active{
+    display: block;
+}
+
+
+.screen h1{
+    margin-bottom: 20px;
+    font-size: 3rem;
+    color: rgba(255, 68, 0, 0.782);
+}
+.screen .buttonn{
+    background-color:rgba(255, 68, 0, 0.782);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #fff;
+    line-height: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.4s ease;
+    
+}
+.screen .buttonn:hover{
+background-color: rgba(255, 68, 0, 0.529);
+}
+
+.screen h2{
+    font-size: 1.5rem;
+    /* margin-bottom: 20px; */
+    color: rgba(255, 68, 0, 0.782);
+margin-top: 20px;
+
+
+}
+.quiz_screen .quiz_info{
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+}
+.quiz_screen .answers_container{
+width: 100%;
+display: flex;
+flex-direction: column;
+padding:20px 30px;
+
+}
+.answers_container .answer-btn{
+    height: 37px;
+    background-color: rgba(255, 68, 0, 0.196);
+    color: #817777;
+    margin-bottom: 10px;
+    border-radius: 0.3rem;
+    border: 2px solid   rgba(255, 68, 0, 0.589) ;
+    padding: 5px 10px;
+    text-align: left;
+    font-size: 1.1rem;
+    transition: all 0.5s ease;
+    cursor: pointer;
+    
+}
+.answer-btn:hover{
+    background-color:  rgba(255, 68, 0, 0.388);
+}
+.answer-btn.correct{
+    background-color: rgba(156, 247, 156, 0.788);
+    border: 1px solid   rgba(114, 252, 114, 0.788) ;
+
+}
+.answer-btn.incorrect{
+    background-color:rgba(255, 107, 107, 0.927);
+    border: 1px solid   rgba(254, 44, 44, 0.962) ;
+
+}
+
+.quiz_screen .progress_box{
+    position: relative;
+    margin: 15px auto ;
+    width: 85%;
+    height: 12px;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid ;
+}
+
+
+.quiz_screen .progress_box .progress{
+    position: absolute;
+    height: 100%;
+    background-color: rgba(255, 68, 0, 0.782);
+    /* width: 100%; */
+  
+
+}
+
+
+/*----- results */
+
+.result_info{
+    background-color: rgba(255, 68, 0, 0.196);
+    width: 60%;
+    padding: 10px;
+    border-radius: 15px;
+    margin: 10px auto;
+
+}
+
+.screen p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+
+
+/* responsive desgin */
+
+
+
+@media (max-width: 500px){
+.screen{
+    padding: 1rem;
+}
+.screen h1{
+    font-size: 2rem;
+}
+.screen p{
+    font-size: 1rem;
+}
+.screen h2{
+    font-size: 1.1rem;
+}
+.screen .buttonn{
+    padding:5px 10px ;
+    font-size: 17px;
+}
+.answer-btn{
+    padding: 2px 5px;
+    font-size: 1rem;
+}
+
+
+}
